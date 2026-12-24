@@ -11,7 +11,6 @@ public:
         items_.push_back(value);
     }
 
-    // Удаляет и возвращает первый элемент; std::nullopt, если пусто
     std::optional<int> dequeue() {
         if (items_.empty()) {
             return std::nullopt;
